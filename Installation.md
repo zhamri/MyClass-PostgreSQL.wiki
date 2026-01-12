@@ -1,3 +1,10 @@
+## How to Confirm What’s Linked Right Now
+```
+brew list --versions postgresql
+brew info postgresql
+psql --version
+```
+
 ## How to install PostgreSQL 16 
 ### Step 1: Install explicitly
 ```
