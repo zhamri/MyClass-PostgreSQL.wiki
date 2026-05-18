@@ -7,7 +7,7 @@
 | Faster simple apps    | Better advanced queries    |
 | Common in web hosting | Common in enterprise/cloud |
 
-## User Manual
-1. https://www.postgresql.org/docs/
-1. https://www.postgresql.org/docs/18/index.html
+## Additional Reading
+1. https://en.wikipedia.org/wiki/PostgreSQL
+1. https://www.postgresql.org/
 
