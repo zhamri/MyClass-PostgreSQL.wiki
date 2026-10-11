@@ -32,6 +32,24 @@ brew services start postgresql@16
 psql --version
 ```
 
+### Step 6: Log in
+On macOS, especially when PostgreSQL is installed via Homebrew, the initial PostgreSQL superuser is often your macOS username rather than postgres.
+
+#### Log in using your macOS username
+```
+psql -U zhamri -d postgres
+```
+
+#### Or simply:
+```
+psql postgres
+```
+
+#### Or use another database name (if already created):
+```
+psql studentdb
+```
+
 ## References:
 
 1. [Download postgresql](https://www.postgresql.org/download/)
