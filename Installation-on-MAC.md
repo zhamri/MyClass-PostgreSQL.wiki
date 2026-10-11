@@ -1,3 +1,9 @@
+## How to check the latest available version
+```
+brew update
+brew search postgresql
+```
+
 ## How to Confirm What’s Linked Right Now
 ```
 brew list --versions postgresql
